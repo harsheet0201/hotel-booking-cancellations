@@ -3,7 +3,7 @@
 More than **1 in 3 hotel bookings is cancelled**. This project analyses 119,189 real bookings
 to find out **which bookings get cancelled** and **what hotels can do about it**.
 
-**Interactive dashboard:** [Tableau Public](YOUR-TABLEAU-LINK)
+**Interactive dashboard:** [Tableau Public](https://public.tableau.com/app/profile/harsheet.harsheet/viz/HotelBookingCancellations_17973350288800/Dashboard1)
 **Presentation:** [Final presentation (PDF)](Harsheet%20Final%20project%20Data%20Analysis.pdf)
 
 ![Dashboard](dashboard.png)
