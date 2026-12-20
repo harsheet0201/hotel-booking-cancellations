@@ -29,7 +29,8 @@ to find out **which bookings get cancelled** and **what hotels can do about it**
 | 3. Load into a database | Python + MySQL | [load_to_mysql.ipynb](load_to_mysql.ipynb) |
 | 4. Answer the questions | SQL (MySQL) | [analysis_queries.sql](analysis_queries.sql) |
 | 5. Check robustness | Python | [duplicates_check.ipynb](duplicates_check.ipynb) |
-| 6. Dashboard | Tableau Public | [link](YOUR-TABLEAU-LINK) |
+| Bookings with 0 guests | removed (not real stays) | 180 |
+| 6. Dashboard | Tableau Public | [link](https://public.tableau.com/app/profile/harsheet.harsheet/viz/HotelBookingCancellations_17973350288800/Dashboard1) |
 
 ### Data cleaning
 | Step | Action | Rows removed |
